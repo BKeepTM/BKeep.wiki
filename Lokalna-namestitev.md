@@ -1,18 +1,14 @@
 # Namestitev
-## BKeep – Glavni Repozitorij
-
-Dobrodošli v glavnem repozitoriju za projekt **BKeep**, ki združuje vse module aplikacije:
+### Moduli aplikacije:
 
 - `bkeep-api` – Backend storitev (API)
 - `bkeep-web-app` – Web frontend
 - `bkeep-scraper` – Scraperji podatkov
 - `bkeep-prevajanje` – Domensko specifični programski jezik
 
----
+## Namestitev (kloniranje s submoduli)
 
-### Namestitev (kloniranje s submoduli)
-
-#### 1. Kloniraj repozitorij s submoduli:
+### 1. Kloniraj repozitorij s submoduli:
 
 ```bash
 git clone --recurse-submodules git@github.com:BKeepTM/BKeep.git
