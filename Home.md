@@ -14,7 +14,7 @@ Ta dokumentacija je namenjena tako uporabnikom kot razvijalcem spletne aplikacij
 
 ## 1. Navodila za namestitev in prijavo v sistem
 
-Ker je Bkeep spletna aplikacija, namestitev na lokalni računalnik ni potrebna. Za uporabo potrebujete le spletni brskalnik in internetno povezavo.
+Glej lokalno namestitev
 
 ### Korak 1: Registracija novega uporabnika
 
