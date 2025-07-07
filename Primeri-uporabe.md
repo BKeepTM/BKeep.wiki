@@ -1,4 +1,4 @@
-tu je predstavljenih pet najpogostejših načinov uporabe aplikacije BKeep.
+Tu je predstavljenih pet najpogostejših načinov uporabe aplikacije BKeep.
 
 ### Primer 1: Ustvarjanje novega panja
 
