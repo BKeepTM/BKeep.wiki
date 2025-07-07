@@ -22,9 +22,6 @@ Glej lokalno namestitev
 
 1.  Obiščite našo spletno stran.
 2.  Na vstopni strani boste videli obrazec za prijavo. Pod njim kliknite na gumb ali povezavo **"Registracija"** (ali "Don't have an account? Register").
-    
-    *[Slika: Gumb za registracijo pod prijavnim obrazcem]*
-    
 3.  Odprla se bo stran za registracijo. Vnesite svoje uporabniško ime, e-poštni naslov in varno geslo v ustrezna polja.
 4.  Kliknite na gumb **"Registriraj se"**.
 5.  Če je bila registracija uspešna, boste preusmerjeni nazaj na stran za prijavo.
@@ -32,9 +29,6 @@ Glej lokalno namestitev
 ### Korak 2: Prijava v sistem
 
 1.  Na strani za prijavo vnesite uporabniško ime in geslo, ki ste ju določili med registracijo.
-    
-    *[Slika: Stran za prijavo z izpolnjenimi polji]*
-    
 2.  Kliknite na gumb **"Prijava"**.
 3.  Po uspešni prijavi boste preusmerjeni na glavno nadzorno ploščo, kjer imate pregled nad celotno aplikacijo.
     
