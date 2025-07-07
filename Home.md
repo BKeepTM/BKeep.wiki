@@ -4,9 +4,10 @@ Ta dokumentacija je namenjena tako uporabnikom kot razvijalcem spletne aplikacij
 ## Kazalo
 
 1.  [Navodila za namestitev in prijavo v sistem](#1-navodila-za-namestitev-in-prijavo-v-sistem)
-2.  [Dokumentacija izvedenih lastnosti](#2-dokumentacija-izvedenih-lastnosti)
-    *   [API dokumentacija](#api-dokumentacija)
-    *   [Podatkovna baza](#podatkovna-baza)
+2.  [Dokumentacija izvedenih lastnosti](https://github.com/BKeepTM/BKeep/wiki/Dokumentacija-izvedenih-lasnosti)
+3.  [Lokalna namestitev](https://github.com/BKeepTM/BKeep/wiki/Lokalna-namestitev)
+4.  [Specifikacije](https://github.com/BKeepTM/BKeep/wiki/Projektne-specifikacije)
+5.  [Primeri uporabe](https://github.com/BKeepTM/BKeep/wiki/Primeri-uporabe)
 
 ---
 
